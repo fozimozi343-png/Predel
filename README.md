@@ -100,7 +100,7 @@ However, full autonomy remains a development objective rather than a claim of an
 
 Particular emphasis is placed on verifiable results. The number of experiments, architectural prototypes, or unverified capabilities is not considered evidence of independent intellectual development.
 
-One of the most important future tests will be the system's ability to continue developing after Codex assistance has ended. This will make it possible to distinguish between capabilities introduced through development tools and capabilities independently acquired by Predel.
+One of the most important future tests will be the system's ability to continue developing after AI-assisted development support has ended. This will make it possible to distinguish between capabilities introduced through development tools and capabilities independently acquired by Predel.
 
 ### 8. Authorship and Development Openness
 
@@ -114,13 +114,13 @@ This decision is based on the need to retain control over the original developme
 
 The author is prepared to provide a description of the project, its concept, research areas, architectural principles, and available results without disclosing confidential source materials.
 
-### 9. Request to OpenAI
+### 9. Development Support
 
-Further development of Predel requires advanced software engineering tools and intelligent development assistance.
+Further development of Predel requires advanced software engineering tools, intelligent development assistance, and sustained access to computational resources.
 
-Given the scale of the project, the complexity of its architecture, and the need for sustained engineering work, the author respectfully asks OpenAI to consider providing six months of access to Codex.
+Given the scale of the project, the complexity of its architecture, and the need for continuous engineering and research work, external support could make a significant difference to its development.
 
-The intended areas of Codex assistance include:
+The project would particularly benefit from access to advanced AI-assisted development tools capable of:
 
 - analyzing and maintaining the existing architecture;
 - extending interconnected software components;
@@ -131,11 +131,11 @@ The intended areas of Codex assistance include:
 - advancing autonomous cumulative self-development mechanisms;
 - preparing the system for independent evaluation.
 
-A six-month period would provide an opportunity to focus on the systematic development of the existing system, validate its capabilities, and prepare it for a stage of independent operation.
+Access to such tools would allow the author to focus on systematically developing the existing system, validating its capabilities, and preparing it for a stage of independent operation.
 
-The author asks OpenAI to consider supporting the project despite the fact that its source code cannot currently be released publicly.
+The author welcomes opportunities for support from organizations and developers interested in advancing independent mathematical research and experimental software systems.
 
-As an alternative to disclosing confidential materials, architectural descriptions, technical information, and demonstration results may be provided within an agreed scope.
+Since Predel is still under active development, its source code and internal technical materials are not publicly available. However, the author is prepared to provide project descriptions, architectural explanations, technical information, and demonstrations of available results within an appropriate scope.
 
 ### 10. Long-Term Vision
 
